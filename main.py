@@ -7,6 +7,7 @@ st.set_page_config(page_title="Savings Planner AI", page_icon="💰")
 
 # --- القائمة الجانبية (Sidebar) ---
 with st.sidebar:
+    st.subheader("صمم بواسطة أدهم 🚀")
     st.header("👤 بياناتك المالية")
     income = st.number_input("راتبك الشهري ($)", min_value=0, value=5000)
     save_percent = st.slider("نسبة الادخار المستهدفة (%)", 0, 100, 20)
@@ -19,7 +20,7 @@ with st.sidebar:
     
     st.divider()
     saving_goal = st.text_input("ما هو هدفك؟", placeholder="مثلاً: شراء سيارة")
-    st.subheader("صمم بواسطة أدهم 🚀")
+    
 
 # --- الصفحة الرئيسية ---
 st.title("💰 Smart Savings Planner")
