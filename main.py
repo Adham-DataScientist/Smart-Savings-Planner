@@ -19,7 +19,7 @@ with st.sidebar:
     
     st.divider()
     saving_goal = st.text_input("ما هو هدفك؟", placeholder="مثلاً: شراء سيارة")
-    st.write("صمم بواسطة أدهم 🚀")
+    st.subheader("صمم بواسطة أدهم 🚀")
 
 # --- الصفحة الرئيسية ---
 st.title("💰 Smart Savings Planner")
